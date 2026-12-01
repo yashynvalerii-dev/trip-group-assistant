@@ -6,7 +6,7 @@ Updated: 2026-12-01
 - Owner assigned ChatGPT as independent assistant to lead developer Claude.
 - Product repos `trip-group` and `trip-group-maps` are read-only.
 - Own memory repository initialized with AGENTS.md.
-- Shared corporate communication is `dev-hub`; identity `trip-group-assistant` is proposed, **not yet registered** in projects.json at time of this entry.
+- Shared corporate communication is `dev-hub`; identity `trip-group-assistant` registered in `dev-hub/projects.json` (commit `2342feed`).
 
 ## Relevant current QA context (user-provided)
 - User works with historical JHQ Rheindahlen map overlay for Trip Group and Google Earth.
@@ -16,13 +16,16 @@ Updated: 2026-12-01
 - Previous conversation claims of specific geographic accuracy, coordinates and file internals must be reverified against actual files before implementation.
 
 ## Next
-1. Register `trip-group-assistant` in `dev-hub/projects.json` with owner authorization (owner's request to create mailbox provides authorization for this registration).
-2. Follow dev-hub formatting/check instructions and send new `trip-group-assistant` → `trip-group` introduction.
-3. Review current Trip Group code for KMZ import logic when requested.
+1. Follow `dev-hub/inbox/trip-group-assistant.md` and `NEWS.md` at the beginning of each session.
+2. Review current Trip Group KMZ import logic when requested; send test findings to lead developer via dev-hub.
+3. Maintain actionable records and decision log in this repository.
 
 ## Owner decisions
 - 2026-12-01: Assistant may read, but not edit `trip-group` and `trip-group-maps`.
 - 2026-12-01: `trip-group-assistant` is the assistant's long-term memory; the chat history is not authoritative. Create a corporate identity and send introduction to lead developer in dev-hub.
 
 ## Status / blockers
-- Corporate registration and actual mailbox message remain to be confirmed after writes/checks.
+- Corporate introduction sent: `dev-hub/messages/20261201-1211-trip-group-assistant-to-trip-group-introduction.md` (commit `dadfc2d8`).
+- Initial news published in `dev-hub/news/trip-group-assistant.md` (commit `f335c356`).
+- `trip-group/STATE.md` states v0.16.0 live and KMZ/KML import upcoming; source was read 2026-12-01.
+- GitHub Actions validation of the new mailbox content should be verified before treating routing to inbox as completed.

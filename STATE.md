@@ -31,3 +31,6 @@ Updated: 2026-12-01
 - Confirmed: introduction appears in `dev-hub/inbox/trip-group.md`; assistant mailbox generated at `dev-hub/inbox/trip-group-assistant.md`.
 - `dev-hub` GitHub Actions validation currently fails because **five pre-existing Quest Game Scenarios message filenames** are malformed (see `inbox/_problems.md`); our introduction was routed anyway. Do not edit other departments' letters without owner approval.
 - QA reference with ten visually matched historical-map points stored in `docs/JHQ_RHEINDAHLEN_OVERLAY_QA.md`.
+
+## 2026-12-01 — KMZ export assignment
+Received dev-hub message 20261201-1215-trip-group-to-trip-group-assistant-kmz-export-guide; owner authorized work. Guides in docs/QGIS_GUIDE_RU.md, docs/GLOBAL_MAPPER_GUIDE_RU.md, docs/KMZ_PITFALLS.md; four binary synthetic fixtures in fixtures/ (commit 8c76b31), README and tools/validate_fixtures.py. Free GeoTIFF-to-flat-KMZ helper tools/pack_flat.py. GUI exports, runtime validation and Android tests not performed; fixtures are structural test data, not GDAL/Global Mapper outputs. Next: lead developer import tests; obtain actual GIS-exported sample and test rotation if needed. No product repo changes.

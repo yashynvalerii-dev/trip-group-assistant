@@ -28,4 +28,6 @@ Updated: 2026-12-01
 - Corporate introduction sent: `dev-hub/messages/20261201-1211-trip-group-assistant-to-trip-group-introduction.md` (commit `dadfc2d8`).
 - Initial news published in `dev-hub/news/trip-group-assistant.md` (commit `f335c356`).
 - `trip-group/STATE.md` states v0.16.0 live and KMZ/KML import upcoming; source was read 2026-12-01.
-- GitHub Actions validation of the new mailbox content should be verified before treating routing to inbox as completed.
+- Confirmed: introduction appears in `dev-hub/inbox/trip-group.md`; assistant mailbox generated at `dev-hub/inbox/trip-group-assistant.md`.
+- `dev-hub` GitHub Actions validation currently fails because **five pre-existing Quest Game Scenarios message filenames** are malformed (see `inbox/_problems.md`); our introduction was routed anyway. Do not edit other departments' letters without owner approval.
+- QA reference with ten visually matched historical-map points stored in `docs/JHQ_RHEINDAHLEN_OVERLAY_QA.md`.
